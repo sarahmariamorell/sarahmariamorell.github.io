@@ -7,8 +7,8 @@ nav_order: 4
 cv_pdf: /assets/pdf/CV_Morell.pdf
 ---
 
-<a href="{{ page.cv_pdf | relative_url }}" target="_blank" class="btn btn-sm z-depth-0" role="button">
-  <i class="fa-solid fa-file-pdf"></i> Download my CV here
+<a href="{{ page.cv_pdf | relative_url }}" target="_blank" rel="noopener" aria-label="CV (PDF)" title="CV (PDF)" style="font-size: 2.5rem;">
+  <i class="ai ai-cv"></i>
 </a>
 
 <object data="{{ page.cv_pdf | relative_url }}" type="application/pdf" style="width: 100%; height: 90vh;">
