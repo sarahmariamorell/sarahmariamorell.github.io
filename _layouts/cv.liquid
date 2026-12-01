@@ -4,8 +4,8 @@ layout: default
 
 <div class="post">
   <header class="post-header">
-    <h1 class="post-title">
-      {{ page.title }}
+    <h1 class="post-title" style="display: flex; justify-content: space-between; align-items: center;">
+      <span>{{ page.title }}</span>
       {% if page.cv_pdf %}
         <a
           {% if page.cv_pdf contains '://' %}
@@ -15,9 +15,15 @@ layout: default
           {% endif %}
           target="_blank"
           rel="noopener noreferrer"
-          class="float-right"
+          aria-label="CV (PDF)"
+          title="CV (PDF)"
+          style="line-height: 1;"
         >
-          <i class="fa-solid fa-file-pdf"></i>
+          <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="CV (PDF)">
+            <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/>
+            <path d="M14 3v5h5"/>
+            <text x="12" y="17" text-anchor="middle" font-size="5.5" font-weight="700" fill="currentColor" stroke="none" font-family="sans-serif">PDF</text>
+          </svg>
         </a>
       {% endif %}
     </h1>
