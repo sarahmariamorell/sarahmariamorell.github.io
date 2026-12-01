@@ -1,12 +1,10 @@
 ---
-layout: cv
+layout: page
 permalink: /cv/
 title: CV
-nav: true # back to true as soon as CV is ready to be published
+nav: true
 nav_order: 4
-cv_pdf: /assets/pdf/CV_Morell.pdf # you can also use external links here
-cv_format: rendercv 
-description: 
-toc:
-  sidebar: left
+cv_pdf: /assets/pdf/CV_Morell.pdf
 ---
+
+[Download my CV (PDF)]({{ page.cv_pdf | relative_url }})
