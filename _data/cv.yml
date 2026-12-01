@@ -1,9 +1,9 @@
 cv:
-  name: Dr. Sarah Maria Morell
-  label: 
+  # name: Dr. Sarah Maria Morell
+  # label: 
   # email: (absichtlich auskommentiert: ungueltige Adresse bricht RenderCV ab)
-  location: 
-  image: ""
+  # location: 
+  # image: ""
   summary: Research in Combinatorial Optimization, mainly focusing on network flow problems derived from theoretical frameworks. Teaching responsibilities across diverse formats. Regularly participating in and contributing to prestigious scientific programs and workshops.
   social_networks:
     - network: GitHub
@@ -45,15 +45,3 @@ cv:
         location: Germany
         studyType: Abitur (Highschool Diploma)
         end_date: 2008-07
-
-    Skills:
-      - name: Programming
-        keywords:
-          - Python (working knowledge)
-          - C/C++ (basic knowledge)
-
-      - name: Languages
-        keywords:
-          - German (native)
-          - English (fluent)
-          - French (fluent)
